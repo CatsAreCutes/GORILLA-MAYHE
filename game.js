@@ -43,7 +43,7 @@ function animate(){
  const dt=Math.min(renderer.getDelta(),.04),session=renderer.xr.getSession();
  if(session){for(const source of session.inputSources){const i=source.handedness==='left'?0:1;controllers[i].userData.inputSource=source;}menu.updateInput(session);}
  else{controllers[0].userData.inputSource=null;controllers[1].userData.inputSource=null;}
- chaos.update(dt);roulette.update();physics.update(dt,obstacles,keys);updateMapTravel();
+ chaos.update(dt);roulette.update();physics.update(dt,obstacles,keys);if(roulette.active)velocity.y+=(9.8-roulette.gravity)*dt;updateMapTravel();
  renderer.render(scene,camera);
 }
 menu.updateMap(currentMap);
