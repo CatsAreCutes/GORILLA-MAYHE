@@ -4,8 +4,8 @@ A browser-based Three.js / WebXR gorilla-movement prototype.
 
 ## Controls
 - Quest: enter VR and push off the floor with controller grips to move.
-- Wrist menu: press **X or Y on the left controller** to open/close it.
-- Sliding: build up speed, then click the **left thumbstick** to slide. Sliding preserves momentum with reduced friction.
+- Wrist menu: press **X or Y on the left controller** to open or close it.
+- Sliding: build up speed, then click the **left thumbstick** to slide.
 - Desktop preview: **WASD** move, **SPACE** hop, **SHIFT** slide, **X/Y** menu.
 - Select **START CHAOS** for random jungle events.
 
@@ -18,7 +18,7 @@ Enter the glowing **SILLY ROULETTE ARENA** portal at the edge of the jungle. The
 - `game.js` — scene and game loop.
 - `world.js` — jungle, obstacles, and portals.
 - `physics.js` — arm-push movement, collision, and slide integration.
-- `sliding.js` — momentum-based slide controller.
+- `sliding.js` — slide input and avatar crouch.
 - `menu.js` — X/Y wrist menu and map-specific button.
 - `roulette.js` — random-effects challenge.
 - `events.js` — jungle chaos events.
