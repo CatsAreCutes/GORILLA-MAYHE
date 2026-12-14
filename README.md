@@ -1,23 +1,22 @@
-# GORILLA MAYHEM
+# GORILLA MAYHE
 
-A browser-based Three.js / WebXR gorilla-movement prototype.
+A browser-based Three.js and WebXR jungle movement prototype.
 
 ## Run it
-
-This is a static website. Serve the repository with a static host such as Render, then open the site in a WebXR-capable browser on a VR headset. WebXR requires a secure context (HTTPS, or localhost for local development).
+Deploy this repository as a **static site** on an HTTPS host, then open it in a WebXR-capable browser on a VR headset. WebXR needs HTTPS (or localhost during local development).
 
 ## Controls
+- **VR:** enter VR, then hold a controller grip while your hand is close to the ground to push.
+- **Desktop preview:** W, A, S, D to move; SPACE to hop.
+- Select **START CHAOS** to activate random events.
 
-- In VR: use the headset's VR button, then press and hold a controller grip while your hand is close to the ground to push.
-- Desktop preview: use W, A, S, D to move.
-- Select **START CHAOS** to begin random jungle events.
-
-## Files
-
+## Project files
 - `index.html` — page structure and HUD.
-- `style.css` — HUD and page styling.
-- `game.js` — Three.js scene, monkey avatar, controller input, movement prototype, and random events.
+- `style.css` — HUD styling.
+- `game.js` — scene setup, monkey avatar, controller input and movement.
+- `world.js` — jungle lighting, trees, platforms and landmarks.
+- `events.js` — random events, banana rain, boing, wind, turbo arms and low gravity.
+- `audio.js` — procedural sound effects made with the browser audio API.
 
-## Prototype notes
-
-This is an early prototype, not a finished Gorilla Tag clone. Controller mappings and movement feel should be tested on the target Quest headset. The current arm-push system is intentionally simple and will need tuning for reliable ground contact, collisions, and comfortable movement.
+## Current prototype status
+This is an early playable prototype, not a finished Gorilla Tag clone. The controller movement and grip mapping need testing on the actual Quest headset. Collision handling, arm reach, floor contact and movement feel still need more tuning.
