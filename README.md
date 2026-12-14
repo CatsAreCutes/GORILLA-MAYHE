@@ -1,22 +1,28 @@
-# GORILLA MAYHEM
+# GORILLA MAYHE
 
-A browser-based Three.js and WebXR jungle movement prototype.
-
-## Run it
-Deploy this repository as a **static site** on an HTTPS host, then open it in a WebXR-capable browser on a VR headset. WebXR needs HTTPS (or localhost during local development).
+A browser-based Three.js / WebXR gorilla-movement prototype.
 
 ## Controls
-- **VR:** enter VR, then hold a controller grip while your hand is close to the ground to push.
-- **Desktop preview:** W, A, S, D to move; SPACE to hop.
-- Select **START CHAOS** to activate random events.
+- Quest: enter VR, hold a controller grip near the ground to push.
+- Quest wrist menu: press **X or Y on the left controller** to toggle it.
+- Desktop preview: **WASD** to move, **SPACE** to hop, **X/Y** to toggle the menu.
+- Select **START CHAOS** for random jungle events.
 
-## Project files
-- `index.html` — page structure and HUD.
-- `style.css` — HUD styling.
-- `game.js` — scene setup, monkey avatar, controller input and movement.
-- `world.js` — jungle lighting, trees, platforms and landmarks.
-- `events.js` — random events, banana rain, boing, wind, turbo arms and low gravity.
-- `audio.js` — procedural sound effects made with the browser audio API.
+## Maps and modes
+Walk through the glowing **SILLY ROULETTE ARENA** portal at the far edge of the jungle to enter the separate arena. Walk through **RETURN TO JUNGLE** to go back. The wrist menu only shows **START ROULETTE** while inside the arena.
 
-## Current prototype status
-This is an early playable prototype, not a finished Gorilla Tag clone. The controller movement and grip mapping need testing on the actual Quest headset. Collision handling, arm reach, floor contact and movement feel still need more tuning.
+Silly Roulette is a harmless five-round random-effects challenge: banana storm, super bounce, turbo dash, low gravity, and color party. It does not use weapons or lethal outcomes.
+
+## Files
+- `index.html` — page and HUD.
+- `style.css` — interface and wrist menu.
+- `game.js` — main scene and game loop.
+- `world.js` — expanded jungle, obstacles, and arena portals.
+- `physics.js` — controller arm-push movement and basic obstacle collision.
+- `menu.js` — X/Y wrist menu and map-specific button.
+- `roulette.js` — five-round random-effects challenge.
+- `events.js` — random jungle events.
+- `audio.js` — procedural sound effects.
+
+## Prototype notes
+This is still an early prototype. Controller input mappings, movement feel, collisions and portal distances need testing on the target Quest headset.
