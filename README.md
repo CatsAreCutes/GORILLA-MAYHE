@@ -1,4 +1,4 @@
-# GORILLA MAYHE
+# GORILLA MAYHEM
 
 A browser-based Three.js and WebXR jungle movement prototype.
 
